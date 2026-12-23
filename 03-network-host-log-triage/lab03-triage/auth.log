@@ -1,0 +1,14 @@
+Dec 22 02:11:04 srv-linux-01 sshd[1842]: Accepted publickey for ob_admin from 10.0.10.5 port 51204 ssh2
+Dec 22 02:14:10 srv-linux-01 sshd[1901]: Failed password for invalid user admin from 203.0.113.54 port 44102 ssh2
+Dec 22 02:14:12 srv-linux-01 sshd[1903]: Failed password for root from 203.0.113.54 port 44118 ssh2
+Dec 22 02:14:14 srv-linux-01 sshd[1905]: Failed password for root from 203.0.113.54 port 44129 ssh2
+Dec 22 02:14:17 srv-linux-01 sshd[1907]: Failed password for invalid user test from 203.0.113.54 port 44140 ssh2
+Dec 22 02:14:20 srv-linux-01 sshd[1909]: Failed password for backup_svc from 203.0.113.54 port 44155 ssh2
+Dec 22 02:14:22 srv-linux-01 sshd[1911]: Failed password for backup_svc from 203.0.113.54 port 44162 ssh2
+Dec 22 02:14:25 srv-linux-01 sshd[1913]: Failed password for invalid user oracle from 198.51.100.23 port 59812 ssh2
+Dec 22 02:14:27 srv-linux-01 sshd[1915]: Failed password for backup_svc from 203.0.113.54 port 44179 ssh2
+Dec 22 02:14:31 srv-linux-01 sshd[1917]: Accepted password for backup_svc from 203.0.113.54 port 44190 ssh2
+Dec 22 02:14:31 srv-linux-01 sshd[1917]: pam_unix(sshd:session): session opened for user backup_svc(uid=1004) by (uid=0)
+Dec 22 02:15:42 srv-linux-01 sudo: backup_svc : TTY=pts/1 ; PWD=/home/backup_svc ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash sys_maint
+Dec 22 02:16:05 srv-linux-01 sudo: backup_svc : TTY=pts/1 ; PWD=/home/backup_svc ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo sys_maint
+Dec 22 02:17:19 srv-linux-01 sudo: backup_svc : TTY=pts/1 ; PWD=/home/backup_svc ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
