@@ -8,7 +8,7 @@ A collection of documented Blue Team / SOC Level 1 investigation labs and simula
 | :--- | :--- | :--- | :--- |
 | **01** | [Phishing & Domain Spoofing (M365 Credential Harvesting)](./01-phishing-m365-spoofing/writeup.md) | Email Header Analysis, SPF/DKIM/DMARC Alignment, IoC Extraction, Entra ID Containment | Completed |
 | **02** | [SIEM Log Hunting (KQL — Account Takeover & Phishing)](./02-siem-kql-hunting/writeup.md) | Kusto Query Language (KQL), Passive DNS, Authentication & Network Logs, MITRE ATT&CK | Completed |
-| **03** | Network & Host Log Triage | Windows Event IDs (4624/4625/4688), Linux Logs, Wireshark | Planned |
+| **03** | [Network & Host Log Triage (Linux, Windows & Wireshark)](./03-network-host-log-triage/writeup.md) | Windows Event IDs (4624/4625/4688), Linux Logs, Wireshark | Completed |
 
 ## Methodology
 
